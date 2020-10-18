@@ -1,1 +1,1 @@
-![Discord](https://img.shields.io/discord/766506394119045191?labelColor=%236979B2&color=%237289da&label=%20%20%20&logo=discord&logoColor=white&style=flat)
+<a href="https://discord.gg/MAevWVr"><img alt="Discord" src="https://img.shields.io/discord/766506394119045191?labelColor=%236979B2&color=%237289da&label=%20%20%20&logo=discord&logoColor=white&style=flat"></a>
