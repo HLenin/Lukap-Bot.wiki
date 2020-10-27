@@ -32,3 +32,11 @@ The first step is to make sure that Lukap is on your server! To add a bot to you
 To function correctly, Lukap needs the proper permissions to accomplish certain tasks. The simplest way to achieve this is to give the 'Lukap' role the Administror permission and drag it to the top (or near the top) of the role list.
 
 > <img src='https://media.discordapp.net/attachments/763925384625782794/770174433188511744/ezgif.com-gif-maker_1.gif'>
+
+
+## 🛸 Settings
+
+This section is all about setting the bot up for moderation.
+
+### Mod role
+
