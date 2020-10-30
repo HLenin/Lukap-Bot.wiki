@@ -7,9 +7,12 @@ Lukap is managed by a small body, do not abuse Lukap's features and/or stress ou
 
 There are some light requirements for using Lukap. These requirements are in place to help save resources and for Lukap to not malfunction. Your server must meet all of the requirements below, or Lukap will automatically (or manually) leave your server.
 
-+ **At least 5 or more human members** - What's the point of having bots in your server if it's that's small? The server will just end up being a 'bot collection' server if that's the case.
++ **At least 5 or more human members** - What's the purpose of having bots in your server if your human members are so few? The server might just end up being a 'bot collection' server if that's the case, and 'bot collection' servers are a no-go, read the next requirement.
+
 + **More humans than bots** - Adding a lot of bots to a server just wastes resources and space; making 'bot collection' servers are generally frowned upon. No server should need more bots than humans.
-+ **Decent knowledge of Discord and Discord bots and the ability to read documentation** - Lukap's moderation features are made to be easy-to-use for moderators and admins, but only if they are willing to take time reading this wiki. Even if others ask for support in the [support server](https://discord.gg/MAevWVr), they will sometimes get redirected here into the wiki.
+
++ **Decent knowledge of Discord and Discord bots and the ability to read documentation** - Lukap's moderation features are made to be easy-to-use for moderators and admins, but only if they are willing to take time reading this wiki. Even if others ask for support at the [support server](https://discord.gg/MAevWVr), they will sometimes get redirected here into this wiki.
+
 + **Follow Discord's Terms of Service** - While not automatically detected, if a server is reported for ToS violations, Lukap may be manually removed from that server.
 
 > ⚠ **Please read these requirements; Lukap may automatically (or manually) leave your server if it does not meet them!**
@@ -39,9 +42,9 @@ This section is all about setting the bot up for moderation.
 
 The **Moderator Role** is a role that allows a user with said role to use all of the Moderation commands. The full list of Moderation commands is available at the **Moderation Commands** section via `,,help`.
 
-+ Run `,,modrole @role|Rolename|roleID` or `,,modrole add @role|Rolename|roleID` to set a mod role that has been already made
-+ Run `,,modrole create` to create a new mod role and set it up automatically; once the setup is finished, you can customize it to your liking
-+ Run `,,modrole remove` to disable the mod role
++ Run `,,modrole @role|Rolename|roleID` or `,,modrole add @role|Rolename|roleID` to set a Moderator role that has been already made
++ Run `,,modrole create` to create a new Moderator role and set it up automatically; once the setup is finished, you can customize it to your liking
++ Run `,,modrole remove` to disable the Moderator role
 
 If no Moderator role is set, Moderation commands can only be run if the user has sufficient permissions natively (they would only be able to kick someone with Lukap if and only if they could kick them via the Discord client as well).
 
@@ -49,8 +52,12 @@ If no Moderator role is set, Moderation commands can only be run if the user has
 
 The Muted role is a role that (usually) can be applied to a user to prevent them from sending messages, adding reactions, speaking, and connecting to voice channels. The Muted role will be used for the command `,,mute`.
 
-+ Run `,,mutedrole @role|Rolename|roleID` or `,,mutedrole add @role|Rolename|roleID` to set Muted role that has been already made
-+ Run `,,mutedrole create` to create a new Muted role and set it up automatically; once the setup is finished, you can customize it to your liking
-+ Run `,,mutedrole remove` to disable the Muted role
++ Run `,,mutedrole @role|Rolename|roleID` or `,,mutedrole add @role|Rolename|roleID` to set Muted role that has been already made.
+
++ Run `,,mutedrole create` to create a new Muted role and set it up automatically. Once the setup is finished, you can customize it to your liking.
+
++ Run `,,mutedrole remove` to disable the Muted role.
+
+If no Muted role is set, you will never be able to use the `,,mute` command.
 
 Seems like De Ja Vu isn't it?
