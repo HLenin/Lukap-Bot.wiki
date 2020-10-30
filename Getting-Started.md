@@ -31,7 +31,7 @@ The first step is to make sure that Lukap is on your server! To add a bot to you
 
 To function correctly, Lukap needs proper permissions to accomplish certain tasks. The simplest way to achieve this is to give the 'Lukap' role the Administrator permission and drag it to the top (or near the top) of the role list.
 
-> <img src='https://media.discordapp.net/attachments/763925384625782794/770174433188511744/ezgif.com-gif-maker_1.gif'>
+> <img src='https://media.discordapp.net/attachments/771766428197060628/771767534369505290/GIF_For_Wiki_2.gif'><img src='https://media.discordapp.net/attachments/771766428197060628/771770526032986132/unknown.png'> <img src='https://media.discordapp.net/attachments/771766428197060628/771767700959002634/GIF_For_Wiki_1.gif'>
 
 
 ## 🛸 Settings
