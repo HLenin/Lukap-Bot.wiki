@@ -42,9 +42,11 @@ This section is all about setting the bot up for moderation.
 
 The **Moderator Role** is a role that allows a user with said role to use all of the Moderation commands. The full list of Moderation commands is available at the **Moderation Commands** section via `,,help`.
 
-+ Run `,,modrole @role|Rolename|roleID` or `,,modrole add @role|Rolename|roleID` to set a Moderator role that has been already made
-+ Run `,,modrole create` to create a new Moderator role and set it up automatically; once the setup is finished, you can customize it to your liking
-+ Run `,,modrole remove` to disable the Moderator role
++ Run `,,modrole @role|Rolename|roleID` or `,,modrole add @role|Rolename|roleID` to set a Moderator role that has been already made.
+
++ Run `,,modrole setup` to create a new Moderator role and set it up automatically. Once the setup is finished, you can customize it to your liking.
+
++ Run `,,modrole remove` to disable the Moderator role.
 
 If no Moderator role is set, Moderation commands can only be run if the user has sufficient permissions natively (they would only be able to kick someone with Lukap if and only if they could kick them via the Discord client as well).
 
@@ -54,7 +56,7 @@ The Muted role is a role that (usually) can be applied to a user to prevent them
 
 + Run `,,mutedrole @role|Rolename|roleID` or `,,mutedrole add @role|Rolename|roleID` to set Muted role that has been already made.
 
-+ Run `,,mutedrole create` to create a new Muted role and set it up automatically. Once the setup is finished, you can customize it to your liking.
++ Run `,,mutedrole setup` to create a new Muted role and set it up automatically. Once the setup is finished, you can customize it to your liking.
 
 + Run `,,mutedrole remove` to disable the Muted role.
 
