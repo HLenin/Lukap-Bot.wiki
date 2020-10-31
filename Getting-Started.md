@@ -1,6 +1,6 @@
 ## 🛸 Read This First
 
-Lukap is managed by a small body, do not abuse Lukap's features and/or stress out the manager/s.
+Lukap is managed by a small body, do not abuse Lukap's features and/or stress out the manager/s. Read and obey the light requirements first below.
 
 
 ## 🛸 Requirements
@@ -12,6 +12,8 @@ There are some light requirements for using Lukap. These requirements are in pla
 + **More humans than bots** - Adding a lot of bots to a server just wastes resources and space; making 'bot collection' servers are generally frowned upon. No server should need more bots than humans.
 
 + **Decent knowledge of Discord and Discord bots and the ability to read documentation** - Lukap's moderation features are made to be easy-to-use for moderators and admins, but only if they are willing to take time reading this wiki. Even if others ask for support at the [support server](https://discord.gg/MAevWVr), they will sometimes get redirected here into this wiki.
+
++ **No abusing of API** - We are merely borrowing other website's APIs for our search commands; even though we have cooldowns, I hope that you won't do any means of abusing/overusing the search commands and their APIs. This may result in banning from using the bot if not followed.
 
 + **Follow Discord's Terms of Service** - While not automatically detected, if a server is reported for ToS violations, Lukap may be manually removed from that server.
 
@@ -40,7 +42,7 @@ This section is all about setting the bot up for moderation.
 
 ### Moderator role
 
-The **Moderator Role** is a role that allows a user with said role to use all of the Moderation commands. The full list of Moderation commands is available at the **Moderation Commands** section via `,,help`.
+The **Moderator Role** is a role that allows a user with the said role to use all of the Moderation commands. The full list of Moderation commands is available at the **Moderation Commands** section via `,,help`.
 
 + Run `,,modrole @role|Rolename|roleID` or `,,modrole add @role|Rolename|roleID` to set a Moderator role that has been already made.
 
