@@ -12,7 +12,7 @@ There are some light requirements for using Lukap. These requirements are in pla
 
 + **Decent knowledge of Discord and Discord bots and the ability to read documentation** - Lukap's moderation features are made to be easy-to-use for moderators and admins, but only if they are willing to take time reading this wiki. Even if others ask for support at the [support server](https://discord.gg/MAevWVr), they will sometimes get redirected here into this wiki.
 
-+ **No abusing of API** - We are merely borrowing other website's APIs for our search commands; even though we have cooldowns, I hope that you won't do any means of abusing/overusing the search commands and their APIs. This may result in banning from using the bot if not followed.
++ **No abusing of API** - We are merely borrowing other website's APIs for our search commands, so I want you to not overuse it. Even though the commands have cooldowns, I hope that you won't do any means of abusing/overusing the search commands and their APIs. This may result in banning from using the bot if not followed.
 
 + **Follow Discord's Terms of Service** - While not automatically detected, if a server is reported for ToS violations, Lukap may be manually removed from that server.
 
