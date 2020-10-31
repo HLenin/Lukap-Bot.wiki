@@ -1,7 +1,6 @@
 ## 🛸 Read This First
 
-Lukap is managed by a small body, do not abuse Lukap's features and/or stress out the manager/s. Read and obey the light requirements first below.
-
+Lukap is managed by a small body, do not abuse Lukap's features and/or stress out the manager/s.
 
 ## 🛸 Requirements
 
