@@ -39,18 +39,6 @@ To function correctly, Lukap needs proper permissions to accomplish certain task
 
 This section is all about setting the bot up for moderation.
 
-### Moderator role
-
-The **Moderator Role** is a role that allows a user with the said role to use all of the Moderation commands. The full list of Moderation commands is available at the **Moderation Commands** section via `,,help`.
-
-+ Run `,,modrole @role|Rolename|roleID` or `,,modrole add @role|Rolename|roleID` to set a Moderator role that has been already made.
-
-+ Run `,,modrole setup` to create a new Moderator role and set it up automatically. Once the setup is finished, you can customize it to your liking.
-
-+ Run `,,modrole none` to disable the Moderator role.
-
-If no Moderator role is set, Moderation commands can only be run if the user has sufficient permissions natively (they would only be able to kick someone with Lukap if and only if they could kick them via the Discord client as well).
-
 ### Muted Role
 
 The Muted role is a role that (usually) can be applied to a user to prevent them from sending messages, adding reactions, speaking, and connecting to voice channels. The Muted role will be used for the command `,,mute`.
@@ -62,5 +50,3 @@ The Muted role is a role that (usually) can be applied to a user to prevent them
 + Run `,,mutedrole none` to disable the Muted role.
 
 If no Muted role is set, you will never be able to use the `,,mute` command.
-
-Seems like De Ja Vu isn't it?
