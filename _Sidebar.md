@@ -9,5 +9,5 @@
 > ### [🔎 • Search Commands](https://github.com/HLenin/Lukap-Bot/wiki/Commands#-search-commands)
 > ### [🔨 • Moderation Commands](https://github.com/HLenin/Lukap-Bot/wiki/Commands#-moderation-commands)
 > ### [⚙ • Settings Commands](https://github.com/HLenin/Lukap-Bot/wiki/Commands#-settings-commands)
-> ### [🛠 • Tools & Other Commands](https://github.com/HLenin/Lukap-Bot/wiki/Commands#-tools-and-other-commands)
+> ### [🛠 • Tools and Other CMDs](https://github.com/HLenin/Lukap-Bot/wiki/Commands#-tools-and-other-commands)
 > ### [🎫 • Ticket Commands](https://github.com/HLenin/Lukap-Bot/wiki/Commands#-ticket-commands)
