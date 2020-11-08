@@ -9,8 +9,8 @@ Prefix: `,,` | [Invite](https://discord.com/oauth2/authorize?client_id=765373911
 
 ## [📜 Full Command Reference](https://github.com/HLenin/Lukap-Bot/wiki/Commands)
 
-> ### [🔎 • Search Commands](https://github.com/HLenin/Lukap-Bot/wiki/Commands#-search-commands)
-> ### [🔨 • Moderation Commands](https://github.com/HLenin/Lukap-Bot/wiki/Commands#-moderation-commands)
-> ### [⚙ • Settings Commands](https://github.com/HLenin/Lukap-Bot/wiki/Commands#-settings-commands)
-> ### [🛠 • Tools and General Commands](https://github.com/HLenin/Lukap-Bot/wiki/Commands#-tools-and-general-commands)
-> ### [🎫 • Ticket Commands](https://github.com/HLenin/Lukap-Bot/wiki/Commands#-ticket-commands)
+> ### [🔎 • Search Commands](https://github.com/HLenin/Lukap-Bot/wiki/Commands#--search-commands)
+> ### [🔨 • Moderation Commands](https://github.com/HLenin/Lukap-Bot/wiki/Commands#--moderation-commands)
+> ### [⚙ • Settings Commands](https://github.com/HLenin/Lukap-Bot/wiki/Commands#--settings-commands)
+> ### [🛠 • Tools and General Commands](https://github.com/HLenin/Lukap-Bot/wiki/Commands#--tools-and-general-commands)
+> ### [🎫 • Ticket Commands](https://github.com/HLenin/Lukap-Bot/wiki/Commands#--ticket-commands)
