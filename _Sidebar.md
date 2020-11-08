@@ -6,8 +6,8 @@
 
 ### [📜 Full Command Reference](https://github.com/HLenin/Lukap-Bot/wiki/Commands)
 
-> ### [🔎 • Search Commands](https://github.com/HLenin/Lukap-Bot/wiki/Commands#-search-commands)
-> ### [🔨 • Moderation Commands](https://github.com/HLenin/Lukap-Bot/wiki/Commands#-moderation-commands)
-> ### [⚙ • Settings Commands](https://github.com/HLenin/Lukap-Bot/wiki/Commands#-settings-commands)
-> ### [🛠 • Tools & General CMDs](https://github.com/HLenin/Lukap-Bot/wiki/Commands#-tools-and-general-commands)
-> ### [🎫 • Ticket Commands](https://github.com/HLenin/Lukap-Bot/wiki/Commands#-ticket-commands)
+> ### [🔎 • Search Commands](https://github.com/HLenin/Lukap-Bot/wiki/Commands#--search-commands)
+> ### [🔨 • Moderation Commands](https://github.com/HLenin/Lukap-Bot/wiki/Commands#--moderation-commands)
+> ### [⚙ • Settings Commands](https://github.com/HLenin/Lukap-Bot/wiki/Commands#--settings-commands)
+> ### [🛠 • Tools & General CMDs](https://github.com/HLenin/Lukap-Bot/wiki/Commands#--tools-and-general-commands)
+> ### [🎫 • Ticket Commands](https://github.com/HLenin/Lukap-Bot/wiki/Commands#--ticket-commands)
