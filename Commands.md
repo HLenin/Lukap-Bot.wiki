@@ -1,4 +1,8 @@
-This is a summary of all Lukap's commands. Arguments surrounded by `<>` are **required**, arguments surrounded by `[]` are **optional**, `|` means **or**. Do not include `<>`, `[]`, nor `|` when running commands! A `user` is a normal human account, while a `member` can either be a bot or a human. The argument needs/wants you to mention or input an ID if it's asking you for either a `role`, `channel`, `channel category`, `user`, or `member`.
+This is a summary of all Lukap's commands. Before you start checking out all of the commands, here are some notes for you to know:
+- Arguments surrounded by **`<>` are required**, arguments surrounded by **`[]` are optional**, and **`|` means "or"**.
+- **Do not include `<>`, `[]`, nor `|`** when running commands.
+- A **`user` is a normal human account**, while a **`member` can either be a bot or a user account**.
+- An argument needs/wants you to **mention or input an ID if it's asking you for either a `role`, `channel`, `channel category`, `user`, or `member`**.
 
 
 ## 🔎 • Search Commands
