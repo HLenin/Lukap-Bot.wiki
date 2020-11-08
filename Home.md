@@ -7,10 +7,10 @@ Prefix: `,,` | [Invite](https://discord.com/oauth2/authorize?client_id=765373911
 
 ## [🛸 Getting Started](https://github.com/HLenin/Lukap-Bot/wiki/Getting-Started)
 
-## [📜 Full Command Reference](https://github.com/HLenin/Lukap-Bot/wiki/Full-Command-Reference)
+## [📜 Full Command Reference](https://github.com/HLenin/Lukap-Bot/wiki/Commands)
 
-> ### [🔎 • Search Commands](https://github.com/HLenin/Lukap-Bot/wiki/Full-Command-Reference)
-> ### [🔨 • Moderation Commands](https://github.com/HLenin/Lukap-Bot/wiki/Full-Command-Reference)
-> ### [⚙ • Settings Commands](https://github.com/HLenin/Lukap-Bot/wiki/Full-Command-Reference)
-> ### [🛠 • Tools and Other Commands](https://github.com/HLenin/Lukap-Bot/wiki/Full-Command-Reference)
-> ### [🎫 • Ticket Commands](https://github.com/HLenin/Lukap-Bot/wiki/Full-Command-Reference)
+> ### [🔎 • Search Commands](https://github.com/HLenin/Lukap-Bot/wiki/Commands#-search-commands)
+> ### [🔨 • Moderation Commands](https://github.com/HLenin/Lukap-Bot/wiki/Commands#-moderation-commands)
+> ### [⚙ • Settings Commands](https://github.com/HLenin/Lukap-Bot/wiki/Commands#-settings-commands)
+> ### [🛠 • Tools and Other Commands](https://github.com/HLenin/Lukap-Bot/wiki/Commands#-tools-and-other-commands)
+> ### [🎫 • Ticket Commands](https://github.com/HLenin/Lukap-Bot/wiki/Commands#-ticket-commands)
