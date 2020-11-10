@@ -1,8 +1,43 @@
-This is a summary of all Lukap's commands. Before you start checking out all of the commands, here are some notes for you to know:
+This is a summary of all Lukap's commands. Before you start checking out all of the commands, here are some things you need to know:
 - Arguments surrounded by **`<>` are required**, arguments surrounded by **`[]` are optional**, and **`|` means "or"**.
+
 - **Do not include `<>`, `[]`, nor `|`** when running commands.
-- A **`user` is a normal human account**, while a **`member` can either be a bot or a user account**.
-- An argument needs/wants you to **mention or input an ID if it's asking you for either a `role`, `channel`, `channel category`, `user`, or `member`**.
+
+- **`member` can either be a bot or a user account**, while **`user` is just a user account**.
+
+- **Mention or Input an ID if an argument is asking you for either a `role`, `channel`, `channel category`, `user`, or `member`**.
+
+	+ If an argument has `Name` at the end, then it's asking for a name of that certain thing; for example, `roleName` is only asking for a name of a certain role, so meaning you will input `Update Ping` if there is a role with the name `Update Ping` that you want to provide for that argument.
+
+	+ If an argument has `ID` at the end, then it's asking for the ID of that certain thing; for example, `guildID` is only asking for the server's ID, so meaning you will input `703455306272735313` if the IDof the server that you want to provide is `703455306272735313`.
+
+	+ If an argument has `@` at the start, then it's asking you to ping/mention a role or a member. `#` at the start is for channels.
+
+
+
+## 📜 • General Commands
+
+
+### `,,about`
+
+Shows information about Lukap, including its invite links, creation information, discord servers, some of its features, and a few statistics.
+
+### `,,ping`
+
+Checks Lukap's latency.
+
+### `roleinfo <role>`
+
+Shows information about the provided role.
+
+### `serverinfo`
+
+Shows information about the server this command is used in.
+
+### `userinfo [member]`
+
+Shows information about the provided user/member, or yourself if you don't include any arguments.
+
 
 
 ## 🔎 • Search Commands
@@ -28,9 +63,9 @@ Gets slang and urban definitions from Urban Dictionary.
 
 Translates text from a different language into another different language.
 
-### `,,weather <f|c> <town|city>`
+### `,,weather <F or C> <place>`
 
-Gets the weather of a town or city by its degree type (Fahrenheit/Celsius).
+Gets the weather of a place by its degree type (Fahrenheit/Celsius).
 
 
 
@@ -39,35 +74,43 @@ Gets the weather of a town or city by its degree type (Fahrenheit/Celsius).
 
 ### `,,warn <user> [reason]`
 
-Warns a user that did bad things.
+Warns the provided user.
 
-### `,,warndel <user> [number of warns] [reason]`
+### `,,pardon <user> [number of warns] [reason]`
 
-Removes a number (1 is the default) of warns from a user.
+Removes a number of warns from the provided user. If the number of warns isn't provided, it will result to removing 1 warn.
 
 ### `,,mute <member> [reason]`
 
-Mutes a member. This command will not work if a muted role isn't set up, click [here](https://github.com/HLenin/Lukap-Bot/wiki/Getting-Started#muted-role) to know how to set up a muted role.
+Gives the 'Muted' role to the provided member. If a reason is included, that reason is used in the audit log.
 
 ### `,,unmute <member> [reason]`
 
-Unmutes a muted member. This command will not work if a muted role isn't set up, click [here](https://github.com/HLenin/Lukap-Bot/wiki/Getting-Started#muted-role) to know how to set up a muted role.
+Removes the 'Muted' role from the provided member, if that member is has the 'Muted' role in the first place. If a reason is included, that reason is used in the audit log.
 
 ### `,,kick <member> [reason]`
 
-Kicks a member out of the server.
-
-### `,,softban <member> [reason]`
-
-Bans and immidiately unbans a member to make a decent kick command that deletes the target's previous messages.
+Kicks the provided member
 
 ### `,,ban <member> [reason]`
 
-IP Bans a member out of the server.
+Bans the provided member out of the server. If a reason is included, that reason is used in the audit log.
+
+### `,,softban <member> [reason]`
+
+Bans and then immediately unbans the provided member. This is useful to simultaneously kick a user and clean all of their recent messages. If a reason is included, that reason is used in the audit log.
+
+### `,,silentban <member> [reason]`
+
+Similar to `,,ban` but no messages will be deleted. If a reason is included, that reason is used in the audit log.
 
 ### `,,unban <member> [reason]`
 
-Unbans a banned member.
+Unbans the provided member, if the member was banned in the first place. If a reason is included, that reason is used in the audit log.
+
+### `,,check <member> [reason]`
+
+Checks how many warns the provided member has, as well as their current mute and/or ban status, if available.
 
 
 
@@ -80,16 +123,83 @@ Shows the settings of your server.
 
 ### `,,mutedrole <role>`
 
-Setups the muted role for the `mute` and `unmute` command.
+Sets the 'Muted' role for the `mute` and `unmute` commands.
 
 ### `,,ticketrole <role>`
 
-Setups the ticket role. Users that has the ticket role will be able to manage tickets.
+Sets the 'Ticket Manager' role for the [ticket commands](https://github.com/HLenin/Lukap-Bot/wiki/Commands#--ticket-commands).
 
 ### `,,ticketcategory <channel category>`
 
-This is where the new ticket channels are placed.
+Sets the provided category to which new ticket channels are placed.
 
 ### `,,ticketlog <channel>`
 
-Logs the creation and the closing of tickets.
+Sets the provided channel to which the creation of tickets, the closing of tickets, and the blocking of users from using tickets are logged.
+
+
+
+## 🛠 • Tool Commands
+
+
+### `,,announce <channel> <roleName|roleID> ; <message>`
+
+Pings a role with an announcement in the specified channel. If the role is not mentionable, it will make it mentionable in order to send the message, and then make it unmentionable again.
+
+Examples:
+
+```
+,,announce #updates UpdatesPing ; We aliens managed to take over!
+,,anounce announcement-channel 766574667287756821 ; THIS IS A BIG UPDATE GUYS!!
+,,announce 767169281011875880 Bugs and Updates Ping ; Lukap is missing some commands!
+```
+
+### `,,dehoist <symbol>`
+
+Modifies the nickname of any user using a symbol (such as `!`) to put their name at the top of the member list. By default, this will dehoist any member with names starting with `!`.
+
+### `,,inviteprune <max uses>`
+
+Deletes any invites with uses less than or equal to the provided number. By default, this will prune invites with 0 or 1 uses.
+
+### `,,poll <channel> <question> ~ <choice 1> ; <choice 2> ; [choice 3] ; [choice 4] ; [choice 5]`
+
+Starts a poll that is asking the provided question at the provided channel. Users can choose the choices by clicking a number reaction. There must be atleast 2 choices, and 5 as the maximum.
+
+Examples:
+
+```
+,,poll 767169281011875880 Should I take over Earth? ~ Yes ; No thnx
+,,poll #poll-of-the-day What should I eat? ~ Eggs n Bacon ; Dogs ; Human meat ; Soda bottles
+```
+
+### `,,tinyurl <link>`
+
+Shortens the provided link by using the TinyUrl Shortener.
+
+
+
+## 🎫 • Ticket Commands
+
+All of the commands below, excluding `,,close`, needs the 'Ticket Manager' role for you to be able to use them. See [Ticket Manager Role] to know more about it and how to set it up.
+
+
+### `,,ticket <guildID> <message>`
+
+Opens a new ticket or continues your existing ticket in a certain server. (DMs ONLY)
+
+### `,,reply <message>`
+
+Replies to an existing ticket at an existing ticket channel.
+
+### `,,areply <message>`
+
+Anonymously replies to an existing ticket at an existing ticket channel.
+
+### `,,block <user> [reason]`
+
+Blocks the provided user's ability to create tickets. If a reason is provided, that reason will be sent to the provided user.
+
+### `,,close [reason]`
+
+Closes an existing ticket. This command must be used inside a ticket channel. If a reason is provided, that reason will be sent to the user who created the ticket.
