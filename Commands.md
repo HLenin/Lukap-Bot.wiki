@@ -2,7 +2,7 @@ This is a summary of all Lukap's commands. Before you start checking out all of 
 - Arguments surrounded by **`<>` are required**, arguments surrounded by **`[]` are optional**, and **`|` means "or"**.
 - **Do not include `<>`, `[]`, nor `|`** when running commands.
 - **`member` can either be a bot or a user account**, while **`user` is just a user account**.
-- **Mention or Input an ID if an argument is asking you for either a `role`, `channel`, `channel category`, `user`, or `member`**.
+- **Mention or Input an ID if an argument is asking you for either a `role`, `channel`, `user`, or `member`**.
 	+ If an argument has `Name` at the end, then it's asking for a name of that certain thing; for example, `roleName` is only asking for a name of a certain role, so meaning you will input `Update Ping` if there is a role with the name `Update Ping` that you want to provide for that argument.
 
 	+ If an argument has `ID` at the end, then it's asking for the ID of that certain thing; for example, `guildID` is only asking for the server's ID, so meaning you will input `703455306272735313` if the IDof the server that you want to provide is `703455306272735313`.
@@ -128,19 +128,23 @@ Shows the settings of your server.
 
 ### `,,mutedrole <role>`
 
-Sets the 'Muted' role for the `mute` and `unmute` commands.
+Sets the provided role as the 'Muted' role for the `mute` and `unmute` commands.
 
 ### `,,ticketrole <role>`
 
-Sets the 'Ticket Manager' role for the [ticket commands](https://github.com/HLenin/Lukap-Bot/wiki/Commands#--ticket-commands).
+Sets the provided role as the 'Ticket Support' role for the [ticket commands](https://github.com/HLenin/Lukap-Bot/wiki/Commands#--ticket-commands).
 
-### `,,ticketcategory <channel category>`
+### `,,ticketcategory <categoryID>`
 
 Sets the provided category to which new ticket channels are placed.
 
 ### `,,ticketlog <channel>`
 
 Sets the provided channel to which the creation of tickets, the closing of tickets, and the blocking of users from using tickets are logged.
+
+### `,,suggestchannel <channel>`
+
+Sets the provided channel to which suggestions are placed via the `,,suggest` command.
 
 <hr>
 
@@ -167,7 +171,7 @@ Modifies the nickname of any user using a symbol (such as `!`) to put their name
 
 Deletes any invites with uses less than or equal to the provided number. By default, this will prune invites with 0 or 1 uses.
 
-### `,,poll <channel> <question> ~ <choice 1> ; <choice 2> ; [choice 3] ; [choice 4] ; [choice 5]`
+### `,,poll <channel> <question> ~ <choice 1> ; <choice 2> ; [choice 3 - 5]`
 
 Starts a poll that is asking the provided question at the provided channel. Users can choose the choices by clicking a number reaction. There must be at least 2 choices, and 5 as the maximum.
 
@@ -178,6 +182,10 @@ Examples:
 ,,poll #poll-of-the-day What should I eat? ~ Eggs n Bacon ; Dogs ; Human meat ; Soda bottles
 ```
 
+### `,,suggest <suggestion>`
+
+Similar to `,,poll` but only has the upvote (🔼), unsure (🟦), and downvote (🔽) emojis. It also has its own channel where suggestions spawn. This command is only enabled when a [Suggestion Channel](https://github.com/HLenin/Lukap-Bot/wiki/Getting-Started#suggestion-channel) is set.
+
 ### `,,tinyurl <link>`
 
 Shortens the provided link by using the TinyUrl Shortener.
@@ -186,7 +194,8 @@ Shortens the provided link by using the TinyUrl Shortener.
 
 ## 🎫 • Ticket Commands
 
-All of the commands below, except for `,,close` and `,,ticket`, requires the 'Ticket Manager' role for you to be able to use them. See [Ticket Manager Role](https://github.com/HLenin/Lukap-Bot/wiki/Getting-Started#ticket-manager-role) to know more about it and how to set it up.
+All of the commands below, except for `,,close` and `,,ticket`, requires the 'Ticket Support' role for you to be able to use them. See [Ticket Support Role](https://github.com/HLenin/Lukap-Bot/wiki/Getting-Started#ticket-support
+-role) to know more about it and how to set it up.
 
 
 ### `,,ticket <guildID> <message>`
