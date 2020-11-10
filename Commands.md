@@ -1,26 +1,22 @@
 This is a summary of all Lukap's commands. Before you start checking out all of the commands, here are some things you need to know:
 - Arguments surrounded by **`<>` are required**, arguments surrounded by **`[]` are optional**, and **`|` means "or"**.
-
 - **Do not include `<>`, `[]`, nor `|`** when running commands.
-
 - **`member` can either be a bot or a user account**, while **`user` is just a user account**.
-
 - **Mention or Input an ID if an argument is asking you for either a `role`, `channel`, `channel category`, `user`, or `member`**.
-
 	+ If an argument has `Name` at the end, then it's asking for a name of that certain thing; for example, `roleName` is only asking for a name of a certain role, so meaning you will input `Update Ping` if there is a role with the name `Update Ping` that you want to provide for that argument.
 
 	+ If an argument has `ID` at the end, then it's asking for the ID of that certain thing; for example, `guildID` is only asking for the server's ID, so meaning you will input `703455306272735313` if the IDof the server that you want to provide is `703455306272735313`.
 
 	+ If an argument has `@` at the start, then it's asking you to ping/mention a role or a member. `#` at the start is for channels.
 
-
+<hr>
 
 ## 📜 • General Commands
 
 
 ### `,,about`
 
-Shows information about Lukap, including its invite links, creation information, discord servers, some of its features, and a few statistics.
+Shows information about Lukap, including its invite links, creation information, friend servers, some of its features, and a few statistics.
 
 ### `,,ping`
 
@@ -38,7 +34,7 @@ Shows information about the server this command is used in.
 
 Shows information about the provided user/member, or yourself if you don't include any arguments.
 
-
+<hr>
 
 ## 🔎 • Search Commands
 
@@ -67,7 +63,15 @@ Translates text from a different language into another different language.
 
 Gets the weather of a place by its degree type (Fahrenheit/Celsius).
 
+Examples:
 
+```
+,,weather F Manila
+,,weather c san francisco
+,,weather C tokyo
+```
+
+<hr>
 
 ## 🔨 • Moderation Commands
 
@@ -78,7 +82,7 @@ Warns the provided user.
 
 ### `,,pardon <user> [number of warns] [reason]`
 
-Removes a number of warns from the provided user. If the number of warns isn't provided, it will result to removing 1 warn.
+Removes several warns from the provided user. If the number of warns isn't provided, it will result in removing 1 warn.
 
 ### `,,mute <member> [reason]`
 
@@ -86,7 +90,7 @@ Gives the 'Muted' role to the provided member. If a reason is included, that rea
 
 ### `,,unmute <member> [reason]`
 
-Removes the 'Muted' role from the provided member, if that member is has the 'Muted' role in the first place. If a reason is included, that reason is used in the audit log.
+Removes the 'Muted' role from the provided member, if that member has the 'Muted' role in the first place. If a reason is included, that reason is used in the audit log.
 
 ### `,,kick <member> [reason]`
 
@@ -112,10 +116,11 @@ Unbans the provided member, if the member was banned in the first place. If a re
 
 Checks how many warns the provided member has, as well as their current mute and/or ban status, if available.
 
-
+<hr>
 
 ## ⚙ • Settings Commands
 
+All of the commands below, except for `,,settings`, require the `MANAGE_SERVER` permission. See [Settings at Getting Started](https://github.com/HLenin/Lukap-Bot/wiki/Getting-Started#-settings) for a full instruction about setting up these commands.
 
 ### `,,settings`
 
@@ -137,14 +142,14 @@ Sets the provided category to which new ticket channels are placed.
 
 Sets the provided channel to which the creation of tickets, the closing of tickets, and the blocking of users from using tickets are logged.
 
-
+<hr>
 
 ## 🛠 • Tool Commands
 
 
 ### `,,announce <channel> <roleName|roleID> ; <message>`
 
-Pings a role with an announcement in the specified channel. If the role is not mentionable, it will make it mentionable in order to send the message, and then make it unmentionable again.
+Pings a role with an announcement in the specified channel. If the role is not mentionable, it will make it mentionable to send the message, and then make it unmentionable again.
 
 Examples:
 
@@ -164,7 +169,7 @@ Deletes any invites with uses less than or equal to the provided number. By defa
 
 ### `,,poll <channel> <question> ~ <choice 1> ; <choice 2> ; [choice 3] ; [choice 4] ; [choice 5]`
 
-Starts a poll that is asking the provided question at the provided channel. Users can choose the choices by clicking a number reaction. There must be atleast 2 choices, and 5 as the maximum.
+Starts a poll that is asking the provided question at the provided channel. Users can choose the choices by clicking a number reaction. There must be at least 2 choices, and 5 as the maximum.
 
 Examples:
 
@@ -177,11 +182,11 @@ Examples:
 
 Shortens the provided link by using the TinyUrl Shortener.
 
-
+<hr>
 
 ## 🎫 • Ticket Commands
 
-All of the commands below, excluding `,,close`, needs the 'Ticket Manager' role for you to be able to use them. See [Ticket Manager Role] to know more about it and how to set it up.
+All of the commands below, except for `,,close` and `,,ticket`, requires the 'Ticket Manager' role for you to be able to use them. See [Ticket Manager Role](https://github.com/HLenin/Lukap-Bot/wiki/Getting-Started#ticket-manager-role) to know more about it and how to set it up.
 
 
 ### `,,ticket <guildID> <message>`
