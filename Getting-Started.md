@@ -39,7 +39,7 @@ Run `,,settings` to see your server's settings. By the way, the symbol **`|` mea
 
 ### Logs
 
-Lukap has various logs to keep track of different kinds of server activity. All commands for logs are found in the Settings commands, available via `,,help settings` or even better, the [Full Command Reference](https://github.com/HLenin/Lukap-Bot/wiki/Commands).
+Lukap has various logs to keep track of different kinds of server activity. All commands for logs are found in the Settings commands, available via `,,help settings` or even better, the [Full Command Reference](https://github.com/HLenin/Lukap-Bot/wiki/Commands#ticketlog-channel).
 
 ### Muted Role
 
