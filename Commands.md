@@ -3,11 +3,12 @@ This is a summary of all Lukap's commands. Before you start checking out all of 
 - **Do not include `<>`, `[]`, nor `|`** when running commands.
 - **`member` can either be a bot or a user account**, while **`user` is just a user account**.
 - **Mention or Input an ID if an argument is asking you for either a `role`, `channel`, `user`, or `member`**.
-	+ If an argument has `Name` at the end, then it's asking for a name of that certain thing; for example, `roleName` is only asking for a name of a certain role, so meaning you will input `Update Ping` if there is a role with the name `Update Ping` that you want to provide for that argument.
 
-	+ If an argument has `ID` at the end, then it's asking for the ID of that certain thing; for example, `guildID` is only asking for the server's ID, so meaning you will input `703455306272735313` if the IDof the server that you want to provide is `703455306272735313`.
+	+ If an argument has `Name` at the end, then it's asking for a name of 'that' certain thing you want to provide. For example, `roleName` is only asking for a name of a certain role, so meaning you will input `Update Ping` if there is a role with the name `Update Ping` that you want to provide for that argument.
 
-	+ If an argument has `@` at the start, then it's asking you to ping/mention a role or a member. `#` at the start is for channels.
+	+ If an argument has `ID` at the end, then it's asking for the ID of 'that' certain thing you want to provide. For example, `guildID` is only asking for a server's ID, so meaning you will input `703455306272735313` if the ID of the server that you want to provide is `703455306272735313`.
+
+	+ If an argument has `@` at the start, then it's asking you to ping/mention a `role` or a `member`/`user`, but `#` at the start is the same thing but only for channels.
 
 <hr>
 
@@ -184,9 +185,9 @@ Examples:
 
 ### `,,suggest <suggestion>`
 
-Similar to `,,poll` but only has the upvote (🔼), unsure (🟦), and downvote (🔽) emojis. It also has its own channel where suggestions spawn. This command is only enabled when a [Suggestion Channel](https://github.com/HLenin/Lukap-Bot/wiki/Getting-Started#suggestion-channel) is set.
+Similar to `,,poll` but only has the upvote (🔼) and downvote (🔽) emojis. It also has its own channel where suggestions spawn. This command is only enabled when a [Suggestion Channel](https://github.com/HLenin/Lukap-Bot/wiki/Getting-Started#suggestion-channel) is set.
 
-### `,,tinyurl <link>`
+### `,,shorten <link>`
 
 Shortens the provided link by using the TinyUrl Shortener.
 
@@ -194,8 +195,7 @@ Shortens the provided link by using the TinyUrl Shortener.
 
 ## 🎫 • Ticket Commands
 
-All of the commands below, except for `,,close` and `,,ticket`, requires the 'Ticket Support' role for you to be able to use them. See [Ticket Support Role](https://github.com/HLenin/Lukap-Bot/wiki/Getting-Started#ticket-support
--role) to know more about it and how to set it up.
+All of the commands below, except for `,,close` and `,,ticket`, requires the 'Ticket Support' role for you to be able to use them. See [Ticket Support Role](https://github.com/HLenin/Lukap-Bot/wiki/Getting-Started#ticket-support-role) to know more about it and how to set it up.
 
 
 ### `,,ticket <guildID> <message>`
@@ -212,8 +212,8 @@ Anonymously replies to an existing ticket at an existing ticket channel.
 
 ### `,,block <user> [reason]`
 
-Blocks the provided user's ability to create tickets. If a reason is provided, that reason will be sent to the provided user.
+Blocks the provided user's ability to create tickets. If a reason is provided, that reason is used in the ticket log and will be sent to the provided user.
 
 ### `,,close [reason]`
 
-Closes an existing ticket. This command must be used inside a ticket channel. If a reason is provided, that reason will be sent to the user who created the ticket.
+Closes an existing ticket. This command must be used inside a ticket channel. You need the `MANAGE_CHANNELS` permission to be able to use this command. If a reason is provided, that reason will be sent to the user who created the ticket.
