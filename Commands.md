@@ -68,8 +68,8 @@ Examples:
 
 ```
 ,,weather F Manila
-,,weather c san francisco
-,,weather C tokyo
+,,weather C san francisco
+,,weather f tokyo
 ```
 
 <hr>
@@ -112,6 +112,10 @@ Similar to `,,ban` but no messages will be deleted. If a reason is included, tha
 ### `,,unban <member> [reason]`
 
 Unbans the provided member, if the member was banned in the first place. If a reason is included, that reason is used in the audit log.
+
+## `,,purge <1-100>`
+
+Deletes an amount (1-100) of messages in the current channel.
 
 ### `,,check <member> [reason]`
 
@@ -172,9 +176,9 @@ Modifies the nickname of any user using a symbol (such as `!`) to put their name
 
 Deletes any invites with uses less than or equal to the provided number. By default, this will prune invites with 0 or 1 uses.
 
-### `,,poll <channel> <question> ~ <choice 1> ; <choice 2> ; [choice 3 - 5]`
+### `,,poll [channel] <question> ~ <choice 1> ; <choice 2> ; [choice 3 - 5]`
 
-Starts a poll that is asking the provided question at the provided channel. Users can choose the choices by clicking a number reaction. There must be at least 2 choices, and 5 as the maximum.
+Starts a poll that is asking the provided question at the provided channel. Users can choose the choices by clicking a number reaction. There must be at least 2 choices, and 5 as the maximum. If a channel is not included, it will create the poll at the channel where you're going to run the command.
 
 Examples:
 
@@ -216,4 +220,4 @@ Blocks the provided user's ability to create tickets. If a reason is provided, t
 
 ### `,,close [reason]`
 
-Closes an existing ticket. This command must be used inside a ticket channel. You need the `MANAGE_CHANNELS` permission to be able to use this command. If a reason is provided, that reason will be sent to the user who created the ticket.
+Closes an existing ticket. This command must be used inside a ticket channel. You need the `MANAGE_CHANNELS` permission to be able to use this command. If a reason is provided, that reason will be used in the ticket log and sent to the user who created the ticket.
