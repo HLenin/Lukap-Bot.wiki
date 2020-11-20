@@ -31,9 +31,9 @@ Shows information about the provided role.
 
 Shows information about the server this command is used in.
 
-### `userinfo [member]`
+### `memberinfo [member]`
 
-Shows information about the provided user/member, or yourself if you don't include any arguments.
+Shows information about the provided member. If no member is provided, it will show information about you.
 
 <hr>
 
@@ -164,7 +164,7 @@ Examples:
 
 ```
 ,,announce #updates UpdatesPing ; We aliens managed to take over!
-,,anounce announcement-channel 766574667287756821 ; THIS IS A BIG UPDATE GUYS!!
+,,anounce 767169281011875880 766574667287756821 ; THIS IS A BIG UPDATE GUYS!!
 ,,announce 767169281011875880 Bugs and Updates Ping ; Lukap is missing some commands!
 ```
 
